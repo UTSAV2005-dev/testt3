@@ -26,7 +26,7 @@ SECRET_KEY = 'django-insecure-p(ha85^8-d2l)yi+j0!7^8&tpchm!r@mof8t$3+jrg4_(o%()g
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ["tweet3-2.onrender.com",
+ALLOWED_HOSTS = ["testt3-k57g.onrender.com",
     "localhost",
     "127.0.0.1",]
 
